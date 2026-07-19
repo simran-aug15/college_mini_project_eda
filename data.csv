@@ -1,0 +1,11 @@
+Roll_Number,Student_Name,Email,Phone,Branch,Year,Section,Marks,Attendance(%)
+BT24CSE001,Aarav Sharma,aarav.sharma@example.edu,+91-9876501001,CSE,4th,A,95,92
+BT24CSE002,Ananya Gupta,ananya.gupta@example.edu,+91-9876501002,CSE,4th,A,62,85
+BT24CSE003,Rohan Verma,rohan.verma@example.edu,+91-9876501003,CSE,4th,A,56,68
+BT24CSE004,Priya Singh,priya.singh@example.edu,+91-9876501004,CSE,4th,A,72,77
+BT24CSE005,Karan Mehta,karan.mehta@example.edu,+91-9876501005,CSE,4th,A,70,81
+BT24CSE006,Sneha Patel,sneha.patel@example.edu,+91-9876501006,CSE,4th,B,69,95
+BT24CSE007,Vikram Joshi,vikram.joshi@example.edu,+91-9876501007,CSE,4th,B,63,73
+BT24CSE008,Neha Kapoor,neha.kapoor@example.edu,+91-9876501008,CSE,4th,B,61,88
+BT24CSE009,Rahul Nair,rahul.nair@example.edu,+91-9876501009,CSE,4th,B,98,97
+BT24CSE010,Isha Malhotra,isha.malhotra@example.edu,+91-9876501010,CSE,4th,B,89,90
